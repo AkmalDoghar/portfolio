@@ -13,6 +13,17 @@
   },
   "experience": [
     {
+      "id": 0,
+      "company": "Oasis Infobyte (OIBSIP)",
+      "role": "Web Development & Designing Intern",
+      "period": "2026",
+      "description": "Completed Level 2 and Level 3 web development tasks, building interactive frontend apps and a full-stack MERN pizza delivery platform.",
+      "bullets": [
+        "Built Ovenly Pizza (MERN) with 4-step custom builder, Razorpay verification, live order tracking, and Admin dashboard",
+        "Developed SENTINEL ID (Web Crypto SHA-256 Auth), TASKFLOW 3D, NEBULA X Scientific Calculator, and Nikola Tesla Tribute"
+      ]
+    },
+    {
       "id": 1,
       "company": "DaaS Tech · Libaas e Zauq (Clients)",
       "role": "Freelance Full-Stack Developer",
@@ -70,6 +81,14 @@
     ]
   },
   "projects": [
+    {
+      "id": 0,
+      "title": "Ovenly — Pizza Delivery Full-Stack App",
+      "tech": "React, Vite, Node.js, Express.js, MongoDB, Razorpay, JWT",
+      "link": "https://ovenly-pizza.vercel.app/",
+      "github": "https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L3-PizzaDeliveryApp",
+      "desc": "Full-stack MERN pizza ordering, live tracking, and inventory management platform (OIBSIP Level 3) with Customer & Admin consoles, Razorpay checkout, and automated low-stock alerts."
+    },
     {
       "id": 1,
       "title": "SkyPulse PRO Weather PWA",

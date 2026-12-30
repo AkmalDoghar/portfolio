@@ -1,5 +1,33 @@
 [
   {
+    "id": 1787643601725,
+    "title": "Ovenly — Pizza Delivery Full-Stack App",
+    "role": "Full-Stack MERN Developer",
+    "category": "web",
+    "img": "/images/uploads/oibsip-ovenly-pizza.jpg",
+    "description": "A full-stack MERN pizza ordering, live tracking, and inventory management platform built for Oasis Infobyte (OIBSIP Level 3) with separate Customer and Admin consoles, Dual-Mode Dark/Light theme, and Razorpay checkout.",
+    "tech": [
+      "React",
+      "Vite",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Razorpay",
+      "JWT"
+    ],
+    "problem": "Pizza delivery platforms require secure server-side price verification, atomic inventory updates on payment, real-time order stage tracking, and separate customer and admin workflows.",
+    "features": [
+      "4-step Custom Pizza Builder (base, sauce, cheese, vegetables)",
+      "Razorpay checkout integration with HMAC-SHA256 verification",
+      "Real-time order tracking (Received → In Kitchen → Sent to Delivery)",
+      "Admin executive dashboard with 7-day sales & low-stock email alerts",
+      "Coupon validation, verified reviews & Dual-Mode Dark/Light UI"
+    ],
+    "result": "Deployed full-stack MERN application to Vercel with automated low-stock alerts via node-cron, atomic inventory decrement, and a separate JWT-protected Admin console.",
+    "link": "https://ovenly-pizza.vercel.app/",
+    "github": "https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L3-PizzaDeliveryApp"
+  },
+  {
     "id": 1787643601718,
     "title": "SkyPulse PRO Weather PWA",
     "role": "Lead Full-Stack Developer & UI/UX Designer",
@@ -27,6 +55,102 @@
     "result": "Achieved a 98+ Lighthouse performance rating, sub-second page loads, and a seamless PWA installation experience across iOS and Android devices.",
     "link": "https://skyplusweather.vercel.app/",
     "github": "https://github.com/AkmalDoghar/weather-app"
+  },
+  {
+    "id": 10,
+    "title": "SENTINEL ID — Authentication System",
+    "role": "Frontend & Security Developer",
+    "category": "web",
+    "img": "/images/uploads/oibsip-sentinel-auth.png",
+    "description": "Client-side authentication system (OIBSIP Level 2) featuring 3-step registration, 128-bit salted SHA-256 hashing via Web Crypto API, brute-force lockout, account recovery, and a protected dashboard.",
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Web Crypto API",
+      "SHA-256"
+    ],
+    "problem": "Demonstrating secure password handling, session management, and brute-force protection without a backend using browser-native cryptographic primitives.",
+    "features": [
+      "3-step registration with live username/email availability checks",
+      "128-bit random salt + SHA-256 hashing via Web Crypto API",
+      "5-attempt brute-force lockout timer & forgot-password recovery",
+      "Protected dashboard with 30-min session countdown & audit log"
+    ],
+    "result": "Delivered a complete Indigo-Violet 3D authentication flow with Dark/Light themes, password rotation, and security audit logging.",
+    "link": "",
+    "github": "https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L2-AuthSystem"
+  },
+  {
+    "id": 9,
+    "title": "TASKFLOW 3D — Modern To-Do Web App",
+    "role": "Frontend Developer & UI Designer",
+    "category": "product",
+    "img": "/images/uploads/oibsip-taskflow-3d.png",
+    "description": "Interactive 3D task management web app (OIBSIP Level 2) with pending/completed lists, inline editing, custom 3D dropdowns, interactive mini calendar, activity history restore, and Dark/Light themes.",
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "LocalStorage"
+    ],
+    "problem": "Standard to-do lists often lack rich filtering, accidental deletion recovery, and tactile visual feedback for daily task organization.",
+    "features": [
+      "Pending & Completed task lists with inline editing",
+      "Custom 3D dropdowns & interactive mini calendar",
+      "Live search, priority/status filters & sorting controls",
+      "Activity history modal with one-click deleted task restore"
+    ],
+    "result": "Built a persistent, responsive task manager with localStorage synchronization and smooth 3D keyframe transitions.",
+    "link": "",
+    "github": "https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L2-TodoApp"
+  },
+  {
+    "id": 8,
+    "title": "NEBULA X — 3D Scientific Calculator",
+    "role": "Frontend Developer",
+    "category": "product",
+    "img": "/images/uploads/oibsip-nebula-calc.png",
+    "description": "Frosted-glass 3D scientific calculator (OIBSIP Level 2) powered by a custom recursive-descent expression parser (no eval()), featuring 3D Basic/Scientific mode unfold, DEG/RAD, Ans memory, and deletable history.",
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "CSS Grid"
+    ],
+    "problem": "Web calculators frequently rely on unsafe eval() calls and flat layouts that lack scientific functions or keyboard ergonomics.",
+    "features": [
+      "Custom recursive-descent math parser (zero eval() usage)",
+      "3D Basic to Scientific mode unfold toggle",
+      "Trigonometric & logarithmic functions with DEG/RAD & Ans memory",
+      "Full keyboard support & full-screen deletable calculation history"
+    ],
+    "result": "Created a safe, responsive scientific calculator with 3D orbital background and smooth glassmorphic interactions.",
+    "link": "",
+    "github": "https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L2-Calculator"
+  },
+  {
+    "id": 7,
+    "title": "Nikola Tesla — Interactive Tribute",
+    "role": "Frontend Developer & Designer",
+    "category": "inter",
+    "img": "/images/uploads/oibsip-tesla-tribute.png",
+    "description": "Editorial 5-page tribute to Nikola Tesla (OIBSIP Level 2) with scroll-driven 3D image animations, 3D hover tilt cards, interactive detail modal, and public-domain historical photography.",
+    "tech": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "3D Transforms"
+    ],
+    "problem": "Static tribute pages often feel flat and fail to engage readers across multiple historical eras and inventions.",
+    "features": [
+      "5 distinct light editorial palettes & responsive mobile drawer",
+      "Scroll-linked 3D image-to-side animation",
+      "3D hover tilt cards & interactive scrollable detail modal"
+    ],
+    "result": "Crafted an interactive, accessible historical showcase with properly attributed Wikimedia public-domain assets.",
+    "link": "",
+    "github": "https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L2-TributePage"
   },
   {
     "id": 6,

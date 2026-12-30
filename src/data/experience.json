@@ -1,5 +1,25 @@
 [
   {
+    "id": 0,
+    "period": "2026",
+    "title": "Web Development & Designing Intern (OIBSIP)",
+    "company": "Oasis Infobyte",
+    "type": "Internship (Level 2 & Level 3)",
+    "points": [
+      "Built and deployed Ovenly Pizza (Level 3 MERN full-stack app) with custom pizza builder, Razorpay checkout, live order tracking, and Admin console.",
+      "Engineered 4 interactive Level 2 web apps: SENTINEL ID (salted SHA-256 Auth), TASKFLOW 3D (To-Do), NEBULA X (recursive-descent Scientific Calculator), and Nikola Tesla Tribute.",
+      "Implemented server-side price verification, atomic MongoDB inventory updates, and automated low-stock email alerts."
+    ],
+    "tech": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Razorpay",
+      "JavaScript (ES6+)"
+    ]
+  },
+  {
     "id": 1,
     "period": "2025 – Present",
     "title": "Freelance Frontend & Web Development",
