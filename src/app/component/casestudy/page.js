@@ -171,7 +171,7 @@ export default function CaseStudy() {
 
         <div className="casestudy-proof-btn-group">
           <a
-            href="https://github.com/AkmalDoghar/weather-app"
+            href="https://github.com/AkmalDoghar/OIBSIP/tree/main/WebDev-L3-PizzaDeliveryApp"
             target="_blank"
             rel="noopener noreferrer"
             className="casestudy-btn casestudy-btn--primary"
@@ -180,7 +180,7 @@ export default function CaseStudy() {
           </a>
 
           <a
-            href="https://skyplusweather.vercel.app"
+            href="https://ovenly-pizza.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
             className="casestudy-btn casestudy-btn--demo"
